@@ -11,6 +11,7 @@ My reusable agent skills, starting with selected skills from `~/.agents/skills`.
 | [cast-review-remarks](cast-review-remarks/SKILL.md) | Add pull request review comments and reply to review threads with context from the code. |
 | [make-bugs-confess](make-bugs-confess/SKILL.md) | Investigate bugs in waves, test a simple fix, and compare it with an independent how and why analysis. |
 | [conjure-a-local-review](conjure-a-local-review/SKILL.md) | Review ticket scope, architecture, blast radius, and new code complexity locally before offering to publish findings. |
+| [seal-the-changes](seal-the-changes/SKILL.md) | Split local changes by responsibility and create well-explained Conventional Commits. |
 
 ## Install a skill
 
@@ -22,6 +23,7 @@ npx skills add douglaschalegre/skills --skill summon-a-review
 npx skills add douglaschalegre/skills --skill cast-review-remarks
 npx skills add douglaschalegre/skills --skill make-bugs-confess
 npx skills add douglaschalegre/skills --skill conjure-a-local-review
+npx skills add douglaschalegre/skills --skill seal-the-changes
 ```
 
 Or install manually.
@@ -41,6 +43,7 @@ cp -R skills/summon-a-review ~/.agents/skills/
 cp -R skills/cast-review-remarks ~/.agents/skills/
 cp -R skills/make-bugs-confess ~/.agents/skills/
 cp -R skills/conjure-a-local-review ~/.agents/skills/
+cp -R skills/seal-the-changes ~/.agents/skills/
 ```
 
 [summon-a-review](summon-a-review/SKILL.md) requires [tell-the-story-of-changes](tell-the-story-of-changes/SKILL.md). Install both to use the full workflow.
