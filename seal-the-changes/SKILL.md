@@ -1,6 +1,6 @@
 ---
 name: seal-the-changes
-description: Use quando o usuário pedir para commitar, separar alterações em commits por responsabilidade ou fechar o trabalho com Conventional Commits bem explicados. Escrever ou revisar mensagens não autoriza criar commits.
+description: Use quando o usuário pedir para commitar, separar alterações em commits por responsabilidade ou fechar o trabalho com Conventional Commits bem explicados.
 ---
 
 # Selar as alterações
