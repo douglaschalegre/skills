@@ -1,6 +1,6 @@
 ---
 name: conjure-a-local-review
-description: Use quando o usuário pedir uma revisão profunda de código sem publicar comentários no Pull Request, incluindo análise do escopo do card, arquitetura, blast radius e complexidade do código novo.
+description: Use quando o usuário pedir uma revisão de código. Incluindo análise do escopo do card, arquitetura, blast radius, manutenibilidade e complexidade do código novo.
 ---
 
 # Conjurar uma revisão local
@@ -12,7 +12,7 @@ Revise o código e entregue os achados na conversa. Não publique comentários, 
 1. Leia as instruções do repositório. Identifique a branch ou o PR sob revisão, sua base e a chave do card pelo pedido, pela branch e pela descrição do PR.
 2. Consulte o PR apenas para leitura quando houver um. Use a base real do PR ou a comparação indicada pelo usuário. Para uma branch local sem base conhecida, consulte o histórico e o contexto. Se a comparação continuar ambígua, pergunte antes de atribuir mudanças ao PR.
 3. Examine os commits e o diff entre a base e a branch. Registre as referências comparadas e inclua alterações locais apenas quando fizerem parte do pedido.
-4. Localize e leia as skills `blast-radius` e `principle-build-the-lever` entre as skills disponíveis. Se uma dependência não for encontrada, procure em outras localizações configuradas. Não substitua silenciosamente a skill por outra.
+4. Localize e leia as skills `blast-radius`, `thermo-nuclear-code-quality-review` e `principle-build-the-lever` entre as skills disponíveis. Se uma dependência não for encontrada, procure em outras localizações configuradas. Não substitua silenciosamente a skill por outra.
 
 ## Confronte as mudanças com o card
 
@@ -34,6 +34,12 @@ Execute a investigação orientada pela skill `blast-radius`. Siga os efeitos da
 
 Identifique a condição da qual depende a segurança da mudança e procure demonstrá-la executando o código real. Use testes ou reproduções locais e mantenha artefatos temporários fora do repositório. Não altere a implementação revisada. Registre o que foi executado, o resultado e quais riscos continuam sem comprovação.
 
+## Revise a manutenibilidade
+
+Aplique os critérios de `thermo-nuclear-code-quality-review` ao diff. Compare a branch com a base para identificar crescimento injustificado de arquivos, abstrações desnecessárias e ramificações por caso especial. Procure simplificações que eliminem caminhos ou camadas inteiras sem mudar o comportamento. Descreva a alternativa e o que ela elimina, sem alterar a implementação.
+
+Se a skill estiver indisponível, registre essa frente como pendente e continue as demais verificações.
+
 ## Analise a complexidade do código novo
 
 Use `principle-build-the-lever` para produzir uma verificação reproduzível da complexidade ciclomática das funções adicionadas ou modificadas. Essa skill orienta a criação da ferramenta de verificação, não define uma métrica de complexidade. Compare com a base para separar complexidade preexistente daquela introduzida pela mudança.
@@ -50,7 +56,7 @@ Se `principle-build-the-lever` estiver ausente, informe a dependência faltante 
 
 Apresente primeiro os achados, ordenados por gravidade. Cada achado deve conter o local no código, a categoria da revisão, o cenário afetado, a evidência, o impacto e uma recomendação concreta. Não publique suspeitas como defeitos confirmados.
 
-Resuma as verificações realizadas e a cobertura das quatro frentes, incluindo dependências e fontes indisponíveis. Se não houver achados, diga isso e exponha as limitações da revisão. Uma frente pendente não conta como aprovada.
+Resuma as verificações realizadas e a cobertura das cinco frentes, incluindo dependências e fontes indisponíveis. Se não houver achados, diga isso e exponha as limitações da revisão. Uma frente pendente não conta como aprovada.
 
 Ao terminar a revisão local, pergunte: "Quer que eu use a skill cast-review-remarks para publicar os achados no PR?"
 

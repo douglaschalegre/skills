@@ -1,6 +1,6 @@
 ---
 name: tell-the-story-of-changes
-description: Use quando o usuário pedir para criar, preparar, revisar ou atualizar a descrição de um Pull Request.
+description: Use exclusivamente para escrever a descrição durante a criação de um Pull Request cujo autor será o próprio usuário. Nunca use para revisar código ou para PRs de terceiros.
 ---
 
 # Descrição de Pull Request
