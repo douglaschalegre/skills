@@ -29,7 +29,7 @@ Inicie todo comentário, corpo de revisão ou resposta em uma thread de PR em no
 
 ```markdown
 > [!NOTE]
-> Codex do douglas na área, respondendo com o aval dele!
+> 🤖 Automated by an agent
 ```
 
 ## Publique no local correto

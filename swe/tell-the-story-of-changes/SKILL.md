@@ -38,7 +38,7 @@ Produza uma descrição curta, concreta e fiel ao conteúdo do PR.
 
 ```markdown
 > [!NOTE]
-> Esta descrição foi gerada por IA, usando a skill [tell-the-story-of-changes](https://github.com/douglaschalegre/skills).
+> 🤖 Automated by an agent
 
 ## 1. Descreva o Pull Request (\*)
 
@@ -75,7 +75,7 @@ Este PR [resume o objetivo principal em uma frase].
 
 ```markdown
 > [!NOTE]
-> Esta descrição foi gerada por IA, usando a skill [tell-the-story-of-changes](https://github.com/douglaschalegre/skills).
+> 🤖 Automated by an agent
 
 ## 1. Descreva o Pull Request
 
